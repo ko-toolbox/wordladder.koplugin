@@ -98,7 +98,7 @@ parc,parce,parcs,pardi,pare,parer,pares,parez,pari,paria,parie,paris,parla,parle
 parts,paru,pas,passa,passe,pate,patee,pates,patio,patte,paume,pause,pave,paye,payee,payer,payes,payez,pays,peage
 peau,peaux,peche,pegre,peine,peins,peint,pekin,pelle,penal,pend,pendu,penis,penny,pense,pente,pepe,pepin,perce,percu
 perd,perde,perds,perdu,pere,peres,peri,peril,perir,perle,perse,perte,pese,peser,pesos,peste,pete,peter,petes,petit
-peu,peur,peurs,peut,peux,pfft,phare,phase,philo,photo,piano,pic,pics,pie,piece,pied,pieds,piege,pieu,pieux
+peu,peur,peurs,peut,peux,phare,phase,philo,photo,piano,pic,pics,pie,piece,pied,pieds,piege,pieu,pieux
 pige,piger,piges,pigez,pile,piles,pille,pin,pince,pinot,pins,pinte,pion,pions,pipe,piper,pipes,pipi,pique,pire
 pires,pisse,piste,pitie,pizza,place,plage,plaie,plais,plait,plan,plane,plans,plat,plate,plats,plein,pleut,pli,plie
 plier,plis,plomb,plouc,pluie,plume,plus,pneu,pneus,poche,poele,poeme,poete,poids,poil,poils,poilu,poing,point,poire

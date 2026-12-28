@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.6.5] - 2026-12-28
+
+### Changed
+- Words with no vowel are gone from the French lists: PFFT among the
+  answers, ten more (BRRR, HTTP, WWW...) among the accepted words. The
+  daily ladder can differ from the one of the previous version.
+
 ## [1.6.4] - 2026-12-16
 
 ### Changed
